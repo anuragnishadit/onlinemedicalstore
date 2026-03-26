@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Medical Store</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Miniver&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    main {
+      padding: 40px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="navbar section-content">
+      <a href="#" class="nav-logo"><h2 class="logo-text">MedicalStore</h2></a>
+      <ul class="nav-menu" id="nav-menu">
+        <button id="menu-close-button" class="fas fa-times"></button>
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About Us</a></li>
+        <li><a href="medicine.html" class="nav-link">Medicine</a></li>
+        <li><a href="contact.html" class="nav-link">Contact Us</a></li>       
+        <li><a href="login.html" class="nav-link">Register</a></li>
+      </ul>
+      <button id="menu-open-button" class="fas fa-bars"></button>
+    </nav>
+  </header>
+  <main>      
+    <div class="contact-header">
+      <h2>Contact Us</h2>
+      <p>
+        Reach out to us through the form below or visit our store — your health and satisfaction are our top priorities.
+      </p>
+    </div>
+    <div class="contact-content">
+      <div class="contact-map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3607.1488218241325!2d82.56082487395236!3d25.29920352756416!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x398fdd43d4591361%3A0xa91eb5e0fde339ee!2sDurgawati%20Medical%20and%20General%20Store!5e0!3m2!1sen!2sin!4v1774549590583!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+      <div class="contact-form">
+        <h3>Send Us a Message</h3>
+        <form action="#" method="POST">
+          <label for="name" class="form-label">Full Name</label>
+          <input type="text"  name="name" class="form-control" placeholder="Your name" required>
+          <label for="email" class="form-label">Email Address</label>
+          <input type="email" name="email" class="form-control" placeholder="Your email" required>
+          <label for="message" class="form-label">Message</label>
+          <textarea  name="message" class="form-control" placeholder="Write your message here..." required></textarea>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </main>
+   <footer class="footer-section">
+    <div class="section-content">
+      <p class="copyright-text">© 2025 Medical Store</p>
+      <div class="social-link-list">
+        <a href="#" class="social-link"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" class="social-link"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="#" class="social-link"><i class="fa-brands fa-youtube"></i></a>
+        <a href="#" class="social-link"><i class="fa-brands fa-x-twitter"></i></a>
+      </div>
+      <p class="policy-text">
+        <a href="#" class="policy-link">Privacy Policy</a>
+        <span class="separator">•</span>
+        <a href="#" class="policy-link">Refund Policy</a>
+      </p>
+    </div>
+  </footer>
+  <script>
+    const openBtn = document.getElementById('menu-open-button');
+    const closeBtn = document.getElementById('menu-close-button');
+    const navMenu = document.getElementById('nav-menu');
+    openBtn.addEventListener('click', () => navMenu.classList.add('active'));
+    closeBtn.addEventListener('click', () => navMenu.classList.remove('active'));
+  </script>
+</body>
+</html>

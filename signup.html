@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Medical Store</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Miniver&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+  <style>
+    main {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+      flex-grow: 1;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="navbar section-content">
+      <a href="#" class="nav-logo"><h2 class="logo-text">MedicalStore</h2></a>
+      <ul class="nav-menu" id="nav-menu">
+        <button id="menu-close-button" class="fas fa-times"></button>
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About Us</a></li>
+        <li><a href="medicine.html" class="nav-link">Medicine</a></li>
+        <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+        <li><a href="login.html" class="nav-link">Login</a></li>
+      </ul>
+      <button id="menu-open-button" class="fas fa-bars"></button>
+    </nav>
+  </header>
+  <br/><br/>
+  <main>
+    <div class="signup-container">
+      <h2>Sign Up</h2>
+      <form action="#" method="POST">
+        <div class="mb-3">
+          <label for="fullname" class="form-label">Full Name</label>
+          <input type="text" class="form-control"  name="fullname" placeholder="Enter your full name" required>
+        </div>
+        <div class="mb-3">
+          <label for="email" class="form-label">Email Address</label>
+          <input type="email" class="form-control"  name="email" placeholder="Enter your email" required>
+        </div>
+        <div class="mb-3">
+          <label for="password" class="form-label">Password</label>
+          <input type="password" class="form-control"  name="password" placeholder="Enter your password" required>
+        </div>
+        <div class="mb-3">
+          <label for="confirm-password" class="form-label">Confirm Password</label>
+          <input type="password" class="form-control"  name="confirm_password"
+            placeholder="Re-enter your password" required>
+        </div>
+        <div class="d-grid">
+          <button type="submit" class="btn">Create Account</button>
+        </div>
+        <p class="text-center mt-3">
+          Already have an account ? <a href="login.html">Login</a>
+        </p>
+      </form>
+    </div>
+  </main>
+  <script>
+    const openBtn = document.getElementById('menu-open-button');
+    const closeBtn = document.getElementById('menu-close-button');
+    const navMenu = document.getElementById('nav-menu');
+    openBtn.addEventListener('click', () => navMenu.classList.add('active'));
+    closeBtn.addEventListener('click', () => navMenu.classList.remove('active'));
+  </script>
+</body>
+</html>
